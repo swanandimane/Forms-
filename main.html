@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        input[type="password"] {
+            border: 2px solid blue;
+        }
+    </style>
+
+</head>
+<body>
+    <form>
+        <label for="name">Name*</label>
+        <input type="text" id="name" required placeholder="Enter your Name">
+
+        <label for="email" value="abc@gmail.com">Email</label>
+        <input type="email" id="email" required placeholder="Enter your Email">
+
+        <label for="password">Password*</label>
+        <input type="password" id="password" required placeholder="Enter your password">
+
+        <label for="Gender">Gender*</label>
+        <select id="gender" required>
+        <option>male</option>
+        <option>female</option>
+        <option>other</option>
+        </select>
+
+        <label for="dob">Date of Birth*</label>
+        <input type="date" id="dob" required>
+
+        <lable for ="mobile">Mobile Number*</lable>
+        <input type="tel" id="mobile" pattern=[0-9]{10} required placeholder="Enter your mobile number">
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
